@@ -851,13 +851,6 @@ article.guide .table-scroll { overflow-x: auto; }
 .pct-fill.green { background: linear-gradient(90deg, #7d8a4a, #3d5c38); }
 .pct-fill.gray { background: linear-gradient(90deg, #b3bec7, #5c6c79); }
 
-/* Shade swatch grid */
-.shade-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 16px; margin: 8px 0 26px; }
-.shade { text-align: center; min-width: 0; }
-.shade .iris { width: 100%; max-width: 76px; margin: 0 auto 8px; }
-.shade b { display: block; font-size: 0.88rem; font-weight: 600; line-height: 1.3; }
-.shade span { display: block; font-family: var(--mono); font-size: 0.72rem; color: var(--ink-soft); margin-top: 2px; }
-
 /* Spectrum strip */
 .spectrum { margin: 8px 0 26px; }
 .spectrum-bar {
@@ -1076,3 +1069,25 @@ article.guide .hazel-scale { list-style: none; display: grid; grid-template-colu
 article.guide .hazel-scale li { text-align: center; margin: 0; min-width: 0; }
 .hazel-scale .iris-art { max-width: 76px; margin: 0 auto 8px; }
 .hazel-scale b { display: block; font-size: 0.84rem; font-weight: 600; line-height: 1.3; }
+
+/* Visual named eye color chart */
+article.guide .eye-chart { list-style: none; display: grid; gap: 14px; margin: 8px 0 0; }
+@media (min-width: 640px) { article.guide .eye-chart { grid-template-columns: 1fr 1fr; } }
+article.guide .eye-chart > li {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 0;
+  min-width: 0;
+}
+.ec-head { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; }
+article.guide .ec-head h3 { margin: 0; font-size: 1.25rem; font-family: var(--serif); font-weight: 600; }
+.ec-share { display: block; font-family: var(--mono); font-size: 0.86rem; color: var(--ink-soft); }
+.ec-share b { color: var(--ink); font-size: 1rem; }
+.ec-bar { height: 8px; border-radius: 999px; background: var(--mist); overflow: hidden; margin: 14px 0 16px; }
+.ec-bar .pct-fill { min-width: 6px; }
+article.guide .ec-shades { list-style: none; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+article.guide .ec-shades li { margin: 0; text-align: center; min-width: 0; font-size: 0.8rem; line-height: 1.3; font-weight: 600; }
+.ec-shades .iris-art { max-width: 46px; margin: 0 auto 6px; box-shadow: 0 1px 5px rgba(18, 22, 27, 0.16); }
+article.guide .ec-why { margin: 14px 0 0; font-size: 0.88rem; color: var(--ink-soft); }
