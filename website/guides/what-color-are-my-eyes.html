@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Color Are My Eyes? Free Eye Color Test &amp; Daylight Method</title>
-<meta name="description" content="What color eyes do I have? Take a free eye color test: scan a photo for your exact shade, or use the daylight method. Blue, green, gray, or hazel.">
+<meta name="description" content="What color eyes do I have? Upload a photo to the free eye color test for your exact shade in seconds, or use the daylight method. No sign-up.">
 <link rel="canonical" href="https://eyecolorscanner.com/guides/what-color-are-my-eyes.html">
 <meta name="theme-color" content="#fdfdfc">
 <link rel="icon" href="../assets/app-icon-180.png" type="image/png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Eye Color Identifier">
 <meta property="og:title" content="What Color Are My Eyes? Free Eye Color Test &amp; Daylight Method">
-<meta property="og:description" content="What color eyes do I have? Take a free eye color test: scan a photo for your exact shade, or use the daylight method. Blue, green, gray, or hazel.">
+<meta property="og:description" content="What color eyes do I have? Upload a photo to the free eye color test for your exact shade in seconds, or use the daylight method. No sign-up.">
 <meta property="og:url" content="https://eyecolorscanner.com/guides/what-color-are-my-eyes.html">
 <meta property="og:image" content="https://eyecolorscanner.com/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -23,12 +23,12 @@
   "@graph": [
     {
       "@type": "Article",
-      "headline": "What Color Are My Eyes? Scanner and Daylight Test to Find Out",
-      "description": "How to tell what color eyes you have in daylight, why eyes seem to change color, and how an eye color scanner app names your precise shade.",
+      "headline": "What Color Are My Eyes? Take the Free Eye Color Test",
+      "description": "A free eye color test from a photo: upload a close-up of your eye to get your exact shade, or use the daylight mirror method, plus why eyes seem to change color.",
       "author": { "@type": "Organization", "name": "Vejo Apps" },
       "publisher": { "@type": "Organization", "name": "Vejo Apps" },
       "datePublished": "2026-07-12",
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-11-29",
       "image": "https://eyecolorscanner.com/assets/og-image.png",
       "mainEntityOfPage": "https://eyecolorscanner.com/guides/what-color-are-my-eyes.html"
     },
@@ -45,7 +45,12 @@
         {
           "@type": "Question",
           "name": "What color eyes do I have?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Look in indirect daylight against a neutral background, with no makeup or strong colors nearby. Name the dominant color first, then check for a second color around the pupil — that is how you tell hazel or amber from a single family. For a named shade with exact color values, scan a well-lit photo." }
+          "acceptedAnswer": { "@type": "Answer", "text": "The quickest way to find out is a photo eye color test: upload a sharp close-up of one eye taken in indirect daylight, place the circle over your iris, and the scanner names your closest shade, color family, and rarity. Without a photo, look in a mirror by a window, name the dominant color, then check for a second color around the pupil, which points to hazel or amber." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I find out my eye color from a photo?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes, if the photo is sharp and taken in indirect daylight without flash or filters. A photo eye color test reads the pixels of your iris, leaves out the pupil and reflections, and names the closest shade. Light eyes shift with lighting, so if you have blue, green, gray, or hazel eyes, scan a second photo in different light and compare." }
         },
         {
           "@type": "Question",
@@ -74,6 +79,24 @@
 </script>
 </head>
 <body>
+<svg class="iris-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="iris-fade"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+    <mask id="iris-soft" maskContentUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5" fill="url(#iris-fade)"/></mask>
+    <radialGradient id="iris-shade"><stop offset=".3" stop-opacity=".22"/><stop offset=".5" stop-opacity="0"/><stop offset=".8" stop-color="#140f0a" stop-opacity="0"/><stop offset=".93" stop-color="#140f0a" stop-opacity=".45"/><stop offset="1" stop-color="#140f0a" stop-opacity=".8"/></radialGradient>
+  </defs>
+  <symbol id="iris" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="50" style="fill:var(--c3)"/>
+    <circle cx="50" cy="50" r="42" style="fill:var(--c2)" mask="url(#iris-soft)"/>
+    <circle cx="50" cy="50" r="27" style="fill:var(--c1)" mask="url(#iris-soft)"/>
+    <circle cx="50" cy="50" r="32" fill="none" stroke="#fff" stroke-opacity=".17" stroke-width="36" stroke-dasharray=".6 2.4"/>
+    <circle cx="50" cy="50" r="32" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="36" stroke-dasharray=".5 3.3" stroke-dashoffset="1.3"/>
+    <circle cx="50" cy="50" r="21" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="1.2 .8 2.4 1.1"/>
+    <circle cx="50" cy="50" r="50" fill="url(#iris-shade)"/>
+    <circle cx="50" cy="50" r="14" fill="#0b0a09"/>
+    <ellipse cx="37" cy="33" rx="5.2" ry="3.4" fill="#fff" fill-opacity=".85" transform="rotate(-35 37 33)"/>
+  </symbol>
+</svg>
 
 <header class="site-header">
   <div class="wrap">
@@ -97,14 +120,48 @@
 </nav>
 
 <article class="guide">
-  <h1>What color are my eyes? How to tell what color eyes you have</h1>
-  <p class="byline">By the Eye Color Identifier team · Updated November 9, 2026</p>
+  <h1>What color are my eyes? Take the free eye color test</h1>
+  <p class="byline">By the Eye Color Identifier team · Updated November 29, 2026</p>
 
-  <div class="answer-box">
-    <p><strong>Quick answer:</strong> the simplest free eye color test is a window and a mirror. Look at your eyes in indirect daylight, against a neutral background, with no makeup or strong colors nearby. Identify the dominant color first (brown, blue, green, gray), then check for a second color around the pupil, which points to hazel or amber. For a precise, repeatable answer, scan your eye with an eye color identifier app, which names the closest shade and gives exact color values.</p>
+  <div class="test-hero">
+    <div class="test-hero-head">
+      <svg class="test-hero-art" viewBox="-14 -14 128 128" role="img" aria-labelledby="test-hero-art-title">
+        <title id="test-hero-art-title">Illustration of a blue iris inside the eye color scanner's reading circle</title>
+        <use href="#iris" width="100" height="100" style="--c1:#7fa8c9;--c2:#5b8fc0;--c3:#33608f"/>
+        <circle cx="50" cy="50" r="57" fill="none" stroke="#2367ec" stroke-width="1.6" stroke-dasharray="4 3"/>
+        <path d="M-11 7V-11H7M93-11H111V7M111 93V111H93M7 111H-11V93" fill="none" stroke="#2367ec" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <div>
+        <p class="test-hero-kicker">Free eye color test</p>
+        <h2>Upload a photo of your eye and see your exact shade</h2>
+      </div>
+    </div>
+    <ol class="test-steps">
+      <li>Upload a close-up of one eye</li>
+      <li>Place the circle over your iris</li>
+      <li>Get your shade, color family, and rarity</li>
+    </ol>
+    <div class="test-hero-actions">
+      <a class="btn" href="../tools/eye-color-scanner.html">Upload a photo of my eye</a>
+      <a class="test-hero-alt" href="#daylight-method">Or try the daylight method</a>
+    </div>
+    <p class="test-hero-note">Free, no sign-up. Your photo is read in your browser and never leaves your device.</p>
   </div>
 
-  <p>"What color are my eyes?" sounds like the easiest question in the world, and yet people argue about it their whole lives. Ask it the other common way — what color eyes do I have — and you still get three answers: your license, your family, and the latest selfie. This guide explains why that happens and gives you a reliable way to settle it.</p>
+  <div class="answer-box">
+    <p><strong>Quick answer:</strong> the quickest free eye color test is a photo. Take a sharp close-up of one eye in indirect daylight and run it through the <a href="../tools/eye-color-scanner.html">online eye color scanner</a>: it names your closest shade, such as Hazel Green or Steel Blue, along with your color family and how rare it is. No photo handy? Look in a mirror by a window, name the dominant color (brown, blue, green, gray), then check for a second color around the pupil, which points to hazel or amber.</p>
+  </div>
+
+  <p>"What color are my eyes?" sounds like the easiest question in the world, and yet people argue about it their whole lives. Ask it the other common ways — what color eyes do I have, or what is my eye color — and you still get three answers: your license, your family, and the latest selfie. A photo settles it faster than a mirror, because a close-up shows your iris larger and sharper than you can ever see it at arm's length. This guide covers how the photo test works, why the mirror misleads, and the manual daylight method if you'd rather do it by eye.</p>
+
+  <h2>How the free eye color test works</h2>
+  <p>The test reads the actual pixels of your iris instead of asking quiz questions, so the answer comes from your eye, not from a guess.</p>
+  <ol>
+    <li><strong>Take or upload a close-up.</strong> Face a window in daytime, skip the flash and filters, and get one eye as large and sharp as your camera allows. A photo from your camera roll works too.</li>
+    <li><strong>Mark your iris.</strong> Drag the circle over the colored ring and size it to fit. The pupil, eyelashes, and reflections are left out of the reading.</li>
+    <li><strong>Read your result.</strong> You get the closest named shade, the color family, a match-confidence figure, how rare the color is worldwide, and the hex colors your camera recorded.</li>
+  </ol>
+  <p>Lighting moves light eyes the most. If you have blue, green, gray, or hazel eyes, scan one photo by a window and one indoors; if both readings agree, that is your color.</p>
 
   <h2>Why it's genuinely hard to tell in the mirror</h2>
   <p>Eye color is not painted onto the iris like a wall color. It comes from a small set of ingredients: the brown pigment <em>melanin</em>, a golden pigment called <em>lipochrome</em>, and blue tones created when light scatters in the iris structure itself. The less pigment you have, the more your color depends on light, which is exactly why lighter eyes are so hard to pin down.</p>
@@ -124,7 +181,8 @@
     <a class="btn" href="../tools/eye-color-scanner.html">Scan my eye color</a>
   </div>
 
-  <h2>The five-minute daylight method</h2>
+  <h2 id="daylight-method">No photo? The five-minute daylight method</h2>
+  <p>A mirror and a window still work, as long as you control the light. This is the manual version of the photo test.</p>
   <ol>
     <li><strong>Go to a window in daytime.</strong> Face the light, but not direct sun. Indirect daylight is the most neutral light source you have.</li>
     <li><strong>Remove distractions.</strong> No eye makeup, no colored top near your face; hold a sheet of white paper under your chin to neutralize reflections.</li>
@@ -135,13 +193,13 @@
 
   <h2>What the main colors look like</h2>
   <p>Nearly all eyes fall into six families. The <a href="eye-color-chart.html">full eye color chart</a> covers every shade; here is the short version for identifying yours:</p>
-  <ul>
-    <li><strong>Brown:</strong> the world's most common color, from light chestnut to so dark it reads as black.</li>
-    <li><strong>Blue:</strong> a clear blue tone that stays blue in daylight, from pale ice to deep denim; see the <a href="eye-color-chart.html">shades of blue eyes</a>.</li>
-    <li><strong>Gray:</strong> silvery or steel-colored rather than blue, often with visible darker fibers. Much rarer than blue.</li>
-    <li><strong>Green:</strong> a fairly even green or emerald tone across the iris, without a large brown zone. One of the rarest colors; see <a href="rare-eye-colors.html">rare eye colors</a>.</li>
-    <li><strong>Hazel:</strong> two or more colors in zones, typically brown or gold near the pupil shifting to green or blue at the edge. Compare <a href="hazel-vs-green-eyes.html">hazel vs green</a>.</li>
-    <li><strong>Amber:</strong> a uniform golden, honey, or coppery color across the whole iris.</li>
+  <ul class="family-list">
+    <li><svg class="iris-art" viewBox="0 0 100 100" role="img" aria-label="Brown iris illustration" style="--c1:#7a4a26;--c2:#6b4423;--c3:#5b3a1e"><use href="#iris"/></svg><span><strong>Brown:</strong> the world's most common color, from light chestnut to so dark it reads as black.</span></li>
+    <li><svg class="iris-art" viewBox="0 0 100 100" role="img" aria-label="Blue iris illustration" style="--c1:#7fa8c9;--c2:#5b8fc0;--c3:#33608f"><use href="#iris"/></svg><span><strong>Blue:</strong> a clear blue tone that stays blue in daylight, from pale ice to deep denim; see the <a href="eye-color-chart.html">shades of blue eyes</a>.</span></li>
+    <li><svg class="iris-art" viewBox="0 0 100 100" role="img" aria-label="Gray iris illustration" style="--c1:#a3b0ba;--c2:#8494a1;--c3:#5c6c79"><use href="#iris"/></svg><span><strong>Gray:</strong> silvery or steel-colored rather than blue, often with visible darker fibers. Much rarer than blue.</span></li>
+    <li><svg class="iris-art" viewBox="0 0 100 100" role="img" aria-label="Green iris illustration" style="--c1:#6f8f4e;--c2:#5f8248;--c3:#45673b"><use href="#iris"/></svg><span><strong>Green:</strong> a fairly even green or emerald tone across the iris, without a large brown zone. One of the rarest colors; see <a href="rare-eye-colors.html">rare eye colors</a>.</span></li>
+    <li><svg class="iris-art" viewBox="0 0 100 100" role="img" aria-label="Hazel iris illustration" style="--c1:#8a5a28;--c2:#9b7a36;--c3:#5e7040"><use href="#iris"/></svg><span><strong>Hazel:</strong> two or more colors in zones, typically brown or gold near the pupil shifting to green or blue at the edge. Compare <a href="hazel-vs-green-eyes.html">hazel vs green</a>.</span></li>
+    <li><svg class="iris-art" viewBox="0 0 100 100" role="img" aria-label="Amber iris illustration" style="--c1:#c9892e;--c2:#ad711f;--c3:#855716"><use href="#iris"/></svg><span><strong>Amber:</strong> a uniform golden, honey, or coppery color across the whole iris.</span></li>
   </ul>
   <p>Know your color? The <a href="../tools/eye-color-calculator.html">eye color calculator</a> shows what it means for a child.</p>
 
@@ -159,7 +217,9 @@
 
   <h2>Frequently asked questions</h2>
   <h3>What color eyes do I have?</h3>
-  <p>Look in indirect daylight against a neutral background, with no makeup or strong colors nearby. Name the dominant color first, then check for a second color around the pupil — that is how you tell hazel or amber from a single family. For a named shade with exact color values, scan a well-lit photo.</p>
+  <p>The quickest way to find out is a photo test: upload a sharp close-up of one eye taken in indirect daylight, place the circle over your iris, and the <a href="../tools/eye-color-scanner.html">eye color scanner</a> names your closest shade, color family, and rarity. Without a photo, look in a mirror by a window, name the dominant color, then check for a second color around the pupil, which points to hazel or amber.</p>
+  <h3>Can I find out my eye color from a photo?</h3>
+  <p>Yes, if the photo is sharp and taken in indirect daylight without flash or filters. The test reads your iris pixels, leaves out the pupil and reflections, and names the closest shade. Light eyes shift with lighting, so scan a second photo in different light and compare.</p>
   <h3>How do I find out my exact eye color?</h3>
   <p>Use indirect daylight, a neutral background, and no makeup, then identify the dominant color and any second color around the pupil. For a named shade with exact color values, scan a well-lit photo with an eye color identifier app.</p>
   <h3>Why do my eyes look like a different color every day?</h3>
