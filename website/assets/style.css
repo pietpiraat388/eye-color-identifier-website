@@ -1091,3 +1091,113 @@ article.guide .ec-shades { list-style: none; margin: 0; display: grid; grid-temp
 article.guide .ec-shades li { margin: 0; text-align: center; min-width: 0; font-size: 0.8rem; line-height: 1.3; font-weight: 600; }
 .ec-shades .iris-art { max-width: 46px; margin: 0 auto 6px; box-shadow: 0 1px 5px rgba(18, 22, 27, 0.16); }
 article.guide .ec-why { margin: 14px 0 0; font-size: 0.88rem; color: var(--ink-soft); }
+
+/* ---------- App promo (strip after the answer, band before the footer) ---------- */
+.app-strip, .app-band { color: #fff; background: linear-gradient(150deg, var(--scan-blue) 0%, var(--scan-blue-dark) 100%); }
+.app-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 16px;
+  border-radius: var(--radius);
+  padding: 18px;
+  margin: 0 0 30px;
+}
+.app-strip img { width: 48px; height: 48px; border-radius: 12px; flex: none; align-self: flex-start; }
+.app-strip .as-txt { flex: 1 1 0; min-width: 0; }
+.app-strip .as-txt > * { margin: 0 !important; }
+.app-strip img, .ab-brand img { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.5); }
+.app-strip .as-title {
+  font-size: 1.06rem !important;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #fff;
+  letter-spacing: -0.005em;
+}
+.app-strip .as-txt .as-sub {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.95);
+  margin-top: 3px !important;
+}
+.as-actions { display: flex; gap: 10px; flex: 1 0 100%; }
+.as-btn {
+  flex: 1 1 0;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  background: #fff;
+  color: var(--scan-blue-dark) !important;
+  border: 1.5px solid #fff;
+}
+.as-btn.ghost { background: transparent; color: #fff !important; border-color: rgba(255, 255, 255, 0.6); }
+@media (min-width: 700px) {
+  .app-strip { flex-wrap: nowrap; gap: 18px; padding: 20px 22px; }
+  .app-strip img { width: 56px; height: 56px; border-radius: 14px; align-self: center; }
+  .as-actions { flex: none; }
+  .as-btn { flex: none; padding: 0 18px; }
+}
+.app-band { border-radius: 26px; padding: 28px 24px; margin: 56px 0 0; overflow: hidden; }
+.ab-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.92rem;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.95);
+}
+.ab-brand img { width: 44px; height: 44px; border-radius: 11px; }
+.ab-brand b { display: block; color: #fff; font-size: 1rem; }
+.app-band .ab-title {
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: clamp(1.85rem, 3.6vw, 2.6rem) !important;
+  line-height: 1.12;
+  letter-spacing: -0.012em;
+  color: #fff;
+  margin: 20px 0 12px !important;
+}
+.app-band .ab-body {
+  margin: 0 !important;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.95) !important;
+  max-width: none !important;
+}
+.ab-points { list-style: none; margin: 18px 0 0 !important; padding: 0; display: grid; gap: 10px; font-size: 0.98rem; }
+.ab-points li { display: flex; gap: 10px; align-items: flex-start; margin: 0 !important; line-height: 1.45; }
+.ab-points svg { flex: none; width: 20px; height: 20px; margin-top: 2px; }
+.ab-get { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin-top: 22px; }
+.ab-get .badge img { height: 50px; width: auto; display: block; }
+.ab-qr { display: none; }
+.app-band .ab-note {
+  margin-bottom: 0 !important;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.95) !important;
+  margin-top: 0 !important;
+  line-height: 1.45;
+}
+.ab-phones { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 26px; justify-items: center; }
+.ab-phones img { width: 100%; max-width: 210px; }
+@media (min-width: 1000px) {
+  .ab-get { gap: 16px 22px; }
+  .app-band .ab-note { flex: 1 0 100%; }
+  .ab-note br { display: none; }
+  .app-band { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 56px; align-items: center; padding: 52px 56px; }
+  .ab-phones { margin: 0; grid-template-columns: 210px 210px; gap: 22px; }
+  .ab-qr {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.86rem;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, 0.95);
+  }
+  .ab-qr span.q { background: #fff; border-radius: 10px; padding: 8px; flex: none; }
+  .ab-qr svg { width: 80px; height: 80px; display: block; }
+}
